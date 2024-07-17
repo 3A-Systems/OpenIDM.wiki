@@ -1,4 +1,4 @@
-## <img alt="OpenIDM Logo" src="https://repository-images.githubusercontent.com/829453308/1e14a6c0-6f11-40d6-82a5-877dc6b9199d" />
+## <img alt="OpenIDM Logo" src="https://repository-images.githubusercontent.com/829453308/1e14a6c0-6f11-40d6-82a5-877dc6b9199d" width="600"/>
 
 Управление учетными данными в различных источниках.
 
