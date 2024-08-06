@@ -116,11 +116,11 @@ cat samples/getting-started/data/engineering.csv
 
 Зайдите в консоль администратора, как было описано выше, затем перейдите  **Configure** > **Mappings** > **HumanResources_Engineering** > **Properties** и нажмите кнопку Reconcile.
 
-![OpenIDM  HR Engineering Mapping](images/openidm-intro/0-hr-eng-mapping.png)
+![OpenIDM  HR Engineering Mapping](https://raw.githubusercontent.com/wiki/3A-Systems/OpenIDM/images/openidm-intro/0-hr-eng-mapping.png)
 
 OpenIDM выполнит согласование учетных записей, и перенесет данные Jane Sanchez в хранилище отдела Engineering, как показано на рисунке ниже. 
 
-![OpenIDM reconcile diargram](images/openidm-intro/1-openidm-reconcile-diagram.png)
+![OpenIDM reconcile diargram](https://raw.githubusercontent.com/wiki/3A-Systems/OpenIDM/images/openidm-intro/1-openidm-reconcile-diagram.png)
 
 После согласования проверьте содержимое файла `samples/getting-started/data/engineering.csv` В конце файла вы увидите добавленную ученую запись пользователя Jane Sanchez.
 
@@ -134,11 +134,11 @@ cat openidm-zip/target/openidm/samples/getting-started/data/engineering.csv
 
 OpenIDM умеет сопоставлять атрибуты с различающимися именами. Например, значение атрибута `firstName` отдела HR при согласовании переносится в значение атрибута `firstname` отдела Engineering, как показано на рисунке ниже.
 
-![OpenIDM attributes reconcile diargram](images/openidm-intro/2-openidm-attrs-reconcile-diagram.png)
+![OpenIDM attributes reconcile diargram](https://raw.githubusercontent.com/wiki/3A-Systems/OpenIDM/images/openidm-intro/2-openidm-attrs-reconcile-diagram.png)
 
 В консоли администратора выберите **Configure → Mappings → HumanResources_Engineering → Properties.** Раскройте таблицу **Attributes Grid**. В поле Sample source введите значение `Sanchez`.  В выпадающем списке выберите `jsanchez@example.com`. В таблице вы увидите, настройки согласования атрибутов из хранилища HR в Engineering.
 
-![OpenIDM attributes reconcile table](images/openidm-intro/3-openidm-attrs-reconcile-table.png)
+![OpenIDM attributes reconcile table](https://raw.githubusercontent.com/wiki/3A-Systems/OpenIDM/images/openidm-intro/3-openidm-attrs-reconcile-table.png)
 
 OpenIDM позволяет настраивать согласования, используя файлы конфигурации. Файлы конфигурации для нашего демонстрационного примера находятся в директории `samples/getting-started/conf` с наименованием `provisioner.openicf- *.json`
 
@@ -156,7 +156,7 @@ provisioner.openicf-hr.json
 
 Рассмотрим еще один пример. Предположим, что отдел Engineering хочет заменить все телефонные номера пользователей одним центральным номером. Установим значение по умолчанию для  центрального номера телефона. Для этого в консоли администратора перейдите **Configure → Mappings → HumanResources_Engineering → Properties.**  В разделе Attributes Grid хранилища Engineering выберите атрибут `telephoneNumber` и на закладке Default Values установите значение по умолчанию. 
 
-![Untitled](images/openidm-intro/4-openidm-default-phone.png)
+![OpenIDM default phone](https://raw.githubusercontent.com/wiki/3A-Systems/OpenIDM/images/openidm-intro/4-openidm-default-phone.png)
 
 Нажмите кнопку `Update` а потом `Save`. OpenIDM изменит содержимое файла  [samples/getting-started/conf/sync.json](https://github.com/OpenIdentityPlatform/OpenIDM/blob/master/openidm-zip/src/main/resources/samples/getting-started/conf/sync.json). 
 
