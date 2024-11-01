@@ -873,7 +873,7 @@ switch (objectClass) {
 
 Передите в раздел Configure → Mappings и для `managedUser_systemScriptedrestAccount` нажмите кнопку `Reconcile` .
 
-![OpenIDM mappings](https://raw.githubusercontent.com/wiki/3A-Systems/OpenIDM/images/3-openidm-mappings.png)
+![OpenIDM mappings](https://raw.githubusercontent.com/wiki/3A-Systems/OpenIDM/images/openidm-1c/3-openidm-mappings.png)
 
 Новый пользователь должен быть создан на стороне 1С.
 
@@ -908,6 +908,6 @@ curl -X GET --location "http://localhost:8080/openidm/system/scriptedrest/accoun
 
 Откройте приложение Конфигуратор 1С и проверьте, что новый пользователь был создан.
 
-![1C User list](https://raw.githubusercontent.com/wiki/3A-Systems/OpenIDM/images/4-1c-user-list.png)
+![1C User list](https://raw.githubusercontent.com/wiki/3A-Systems/OpenIDM/images/openidm-1c/4-1c-user-list.png)
 
 Измените данные пользователя (например, атрибут Last Name) в OpenIDM и заново запустите процесс синхронизации. Вы увидите, что учетная запись с таким идентификатором изменена в 1С.
