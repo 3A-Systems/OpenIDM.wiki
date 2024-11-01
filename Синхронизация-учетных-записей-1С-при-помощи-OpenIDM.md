@@ -10,7 +10,7 @@
 
 Откройте Конфигуратор 1С. Добавьте в конфигурацию 1C новый HTTP сервис Пользователи. Сервис будет возвращать учетные записи пользователей их роли, а так же, будет создавать и изменять и удалять учетные записи.
 
-Установите для сервиса коневой URL `api` . Добавьте шаблон URL Пользователи с шаблоном `/users` и шаблон ПользователиОбновитьУдалить с шаблоном `/users/{userId}`
+Установите для сервиса коневой URL `api`. Добавьте шаблон URL Пользователи с шаблоном `/users` и шаблон ПользователиОбновитьУдалить с шаблоном `/users/{userId}`
 
 Добавьте для каждого шаблона методы согласно таблице
 
@@ -173,7 +173,7 @@ https://infostart.ru/1c/articles/842751/
 
 ## Настройка OpenIDM
 
-Скачайте дистрибутив OpenIDM с [GitHub](https://github.com/OpenIdentityPlatform/OpenIDM/releases). Распакуйте архив и перейдите в директорию `openidm` . Запустите OpenIDM командой `./openidm/startup.sh`
+Скачайте дистрибутив OpenIDM с [GitHub](https://github.com/OpenIdentityPlatform/OpenIDM/releases). Распакуйте архив и перейдите в директорию `openidm`. Запустите OpenIDM командой `./openidm/startup.sh`
 
 Добавьте адаптер к REST сервису. Поместите файл `provisioner.openicf-scriptedrest.json` в папку `conf` каталога OpenIDM. Содержимое будет примерно таким:
 
@@ -861,7 +861,7 @@ switch (objectClass) {
 
 ![OpenIDM new user](https://raw.githubusercontent.com/wiki/3A-Systems/OpenIDM/images/openidm-1c/1-new-user.png)
 
-На закладке `Password` задайте пароль по умолчанию для пользователя и нажмите кнопку `Save` .
+На закладке `Password` задайте пароль по умолчанию для пользователя и нажмите кнопку `Save`.
 
 Снова откройте карточку пользователя, и, на закладке Provisioning Roles добавьте ему роль “Менджер”. Если роль еще не существует, добавьте ее, нажав на ссылку “Create New Role”
 
@@ -871,7 +871,7 @@ switch (objectClass) {
 
 Теперь давайте синхронизируем данные.
 
-Передите в раздел Configure → Mappings и для `managedUser_systemScriptedrestAccount` нажмите кнопку `Reconcile` .
+Передите в раздел Configure → Mappings и для `managedUser_systemScriptedrestAccount` нажмите кнопку `Reconcile`.
 
 ![OpenIDM mappings](https://raw.githubusercontent.com/wiki/3A-Systems/OpenIDM/images/openidm-1c/3-openidm-mappings.png)
 
